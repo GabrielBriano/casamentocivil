@@ -75,7 +75,7 @@ export default function App() {
           </span>
           <svg viewBox="0 0 24 32" className="w-8" fill="none" stroke="currentColor" aria-label="Abrir no mapa"><path d="M12 31C5 21 2 16 2 11a10 10 0 0120 0c0 5-3 10-10 20z" /><circle cx="12" cy="11" r="4" /></svg>
         </a>
-        <Mesa className="mx-auto mt-16 w-3/4 mix-blend-multiply" />
+        <Mesa className="mx-auto mt-20 w-3/5 mix-blend-multiply" />
         <a href={zap} target="_blank" rel="noreferrer" className="mt-10 block rounded-full bg-dourado px-6 py-4 text-center text-preto">
           <span className="block font-titulo text-3xl uppercase">Confirme sua presença</span>
           <span>(clique aqui)</span>
