@@ -10,5 +10,5 @@ export default {
   historia: [
     'Chegar até aqui é motivo de muita alegria e, acima de tudo, de gratidão a Deus. É a Ele que dedicamos nossa gratidão por tudo o que nos trouxe até aqui.',
   ],
-  celebracao: 'Depois do cartório, vamos celebrar com um jantar, e você é nosso(a) convidado(a) especial!',
+  celebracao: 'Depois da cerimônia civil, vamos nos reunir para um almoço. Gostaríamos muito de ter você conosco nesse momento.',
 }
