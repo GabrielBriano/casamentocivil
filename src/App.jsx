@@ -47,7 +47,7 @@ export default function App() {
       </section>
 
       <section className="bg-madreperola px-6 py-14">
-        <h2 className={titulo}>O começo do nosso para sempre</h2>
+        <h2 className={titulo}>O nosso para sempre</h2>
         <div className="mt-6 space-y-3 leading-relaxed">
           {c.historia.map((p) => <p key={p}>{p}</p>)}
         </div>
