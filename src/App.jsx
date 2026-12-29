@@ -47,14 +47,14 @@ export default function App() {
       </section>
 
       <section className="bg-madreperola px-6 py-14">
-        <h2 className={titulo}>O nosso para sempre</h2>
+        <h2 className={titulo}>O começo do nosso para sempre</h2>
         <div className="mt-6 space-y-3 leading-relaxed">
           {c.historia.map((p) => <p key={p}>{p}</p>)}
         </div>
         <blockquote className="mt-10 text-center font-['Cormorant_Garamond'] text-2xl font-normal leading-snug">
           Porque <span className="text-[#C9962E]">Dele</span>, por <span className="text-[#C9962E]">Ele</span><br />
           e para <span className="text-[#C9962E]">Ele</span> são todas as coisas.<br />
-          (Romanos 11:36)
+          Romanos 11:36
         </blockquote>
       </section>
 
