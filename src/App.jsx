@@ -51,7 +51,7 @@ export default function App() {
         <div className="mt-6 space-y-3 leading-relaxed">
           {c.historia.map((p) => <p key={p}>{p}</p>)}
         </div>
-        <blockquote className="mt-10 text-center font-['Cormorant_Garamond'] text-2xl font-normal leading-snug">
+        <blockquote className="mt-10 text-center font-texto text-xl font-light leading-relaxed">
           Porque <span className="text-[#C9962E]">Dele</span>, por <span className="text-[#C9962E]">Ele</span><br />
           e para <span className="text-[#C9962E]">Ele</span> são todas as coisas.<br />
           Romanos 11:36

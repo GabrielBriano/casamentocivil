@@ -5,7 +5,7 @@ body { @apply bg-perola text-preto font-texto font-light; }
 
 /* cetim perolado nos tons quentes da paleta */
 .cetim {
-  background: url('./assets/cetim.svg') center / cover;
+  background: url('./assets/cetim.jpg') center / cover;
   border-top: 1px solid #F2D47A;
   border-bottom: 1px solid #F2D47A;
 }
