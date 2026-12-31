@@ -4,7 +4,7 @@ export default {
     colors: { perola: '#EAE7E1', preto: '#242424', luz: '#FFFDFD', madreperola: '#F5F3F2', dourado: '#F2D47A', branco: '#FFFFFF' },
     fontFamily: {
       titulo: ['"Instrument Serif"', 'Georgia', 'serif'],
-      script: ['"Pinyon Script"', 'cursive'],
+      script: ['"Monsieur La Doulaise"', 'cursive'],
       texto: ['Jost', 'system-ui', 'sans-serif'],
     },
   } },
