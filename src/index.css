@@ -9,3 +9,24 @@ body { @apply bg-perola text-preto font-texto font-light; }
   border-top: 1px solid #F2D47A;
   border-bottom: 1px solid #F2D47A;
 }
+
+@keyframes coverReveal {
+  from {
+    clip-path: inset(0 0 100% 0);
+    opacity: 0.94;
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+}
+
+.cover-reveal {
+  animation: coverReveal 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-reveal {
+    animation: none;
+  }
+}

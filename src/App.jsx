@@ -19,7 +19,7 @@ export default function App() {
 
   return (
     <main className="mx-auto max-w-md overflow-hidden bg-perola shadow-2xl">
-      <header className="relative h-screen min-h-[600px] text-luz">
+      <header className="cover-reveal relative h-screen min-h-[600px] text-luz">
         <Foto nome="capa" className="absolute inset-0 h-full w-full grayscale" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-black/60" />
         <div className="relative flex h-full flex-col items-center justify-between py-12 text-center">
