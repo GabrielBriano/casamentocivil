@@ -2,7 +2,7 @@
 export default {
   noivo: 'Gabriel',
   noiva: 'Giovanna',
-  data: 'DD de Fevereiro de 2027',
+  data: '28 de Fevereiro de 2027',
   hora: '13h',
   local: 'Almoço no Restaurante Pecorino',
   endereco: 'Av. Iguatemi, 777 - Shopping Iguatemi (1º Piso)',
