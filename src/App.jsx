@@ -25,7 +25,7 @@ export default function App() {
         <div className="relative flex h-full flex-col items-center justify-between py-12 text-center">
           <div className="grid h-28 w-24 place-items-center rounded-[50%] border border-dourado font-script text-5xl text-dourado outline outline-1 outline-offset-4 outline-dourado/50">GG</div>
           <div className="pb-10">
-            <p className="font-script text-4xl text-dourado">{c.noivo} e {c.noiva}</p>
+            <p className="font-script text-4xl text-dourado">{c.noiva} e {c.noivo}</p>
             <h1 className="font-titulo text-6xl uppercase leading-none">Nosso sim civil</h1>
           </div>
         </div>
